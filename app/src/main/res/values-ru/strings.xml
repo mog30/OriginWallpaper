@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OriginWallpaper</string>
+
+    <!-- Нижний Action Bar -->
+    <string name="tab_gallery">Галерея</string>
+    <string name="tab_editor">Редактор</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- HUD и кнопки редактора -->
+    <string name="status_sleeping">- -</string>
+    <string name="btn_photo">Фото</string>
+    <string name="btn_heatmap">Карта</string>
+    <string name="btn_grid">Сетка</string>
+    <string name="btn_hide_ui">Скрыть</string>
+    <string name="btn_show_ui">UI</string>
+    <string name="btn_reset_view">1:1</string>
+    <string name="btn_apply_wallpaper">На обои</string>
+    <string name="btn_shake">Встряска</string>
+    <string name="btn_params">Параметры</string>
+    <string name="btn_close">Отмена</string>
+
+    <!-- Пустое состояние -->
+    <string name="empty_title">Выберите изображение для обоев</string>
+    <string name="empty_subtitle">Загрузите любое статичное фото из галереи и начните редактирование.</string>
+    <string name="empty_pick_btn">Выбрать...</string>
+
+    <!-- Инструменты редактора -->
+    <string name="tool_live_test">Предпросмотр</string>
+    <string name="tool_lasso">Лассо</string>
+    <string name="tool_brush">Кисть</string>
+    <string name="tool_eraser">Ластик</string>
+    <string name="tool_ml_tap">ML Kit</string>
+    <string name="tool_pivot">Центр. точка</string>
+
+    <!-- Вкладки шторки редактора -->
+    <string name="sheet_tab_zones">Зоны</string>
+    <string name="sheet_tab_depth">2.5D и Часы</string>
+    <string name="sheet_tab_effects">Эффекты</string>
+
+    <!-- Панель зон -->
+    <string name="zones_title">Зоны (%1$d)</string>
+    <string name="zones_add">Добавить зону</string>
+    <string name="zones_default_name">Зона %1$d</string>
+    <string name="zones_empty_hint">Нажмите «+», затем выбрав инструмент отметьте область на картинке.</string>
+    <string name="zones_action_fill">Залить всю</string>
+    <string name="zones_action_clear">Очистить маску</string>
+    <string name="zones_action_up">Выше</string>
+    <string name="zones_action_down">Ниже</string>
+    <string name="zones_action_delete">Удалить</string>
+
+    <string name="behavior_jelly">Желе</string>
+    <string name="behavior_pendulum">Маятник</string>
+    <string name="behavior_pin">Pin</string>
+    <string name="behavior_water">Вода</string>
+
+    <string name="preset_rubber">Резина</string>
+    <string name="preset_soft_jelly">Мягкое желе</string>
+    <string name="preset_slime">Слайм</string>
+    <string name="preset_hair">Волосы</string>
+    <string name="preset_water">Вода</string>
+
+    <string name="weight_paint_section">Weight Paint (границы и спад)</string>
+    <string name="param_edge_feather">Размытие края (Edge Feather)</string>
+    <string name="param_bezier_p1">Bezier P1</string>
+    <string name="param_bezier_p2">Bezier P2</string>
+    <string name="pin_lock_hint">Жёстко замораживает область (вес = 0) поверх остальных зон.</string>
+
+    <string name="zone_physics_section">Физика зоны</string>
+    <string name="param_mass">Масса / Инертность</string>
+    <string name="param_stiffness">Жёсткость (Stiffness)</string>
+    <string name="param_damping">Затухание (Damping)</string>
+    <string name="param_strength">Сила отклика (Strength)</string>
+    <string name="param_touch_sens">Чувствительность касания</string>
+    <string name="param_response_curve">Кривая отклика на тап</string>
+    <string name="param_squash">Сохранение объёма (Squash)</string>
+    <string name="param_max_disp">Макс. смещение (Clamp)</string>
+    <string name="param_gyro">Тряска и гироскоп</string>
+    <string name="param_axis_lock">Ограничение осей</string>
+    <string name="axis_free">Свободно</string>
+    <string name="axis_horizontal">Горизонтально</string>
+    <string name="axis_vertical">Вертикально</string>
+    <string name="axis_radial">Радиально</string>
+
+    <string name="secondary_motion_section">Вторичное движение (Parent-Child)</string>
+    <string name="parent_none">Нет родителя</string>
+    <string name="param_coupling">Передача движения (Coupling)</string>
+    <string name="param_delay">Задержка (Delay)</string>
+    <string name="unit_ms">%1$d мс</string>
+
+    <!-- Вкладка 2.5D и Часы -->
+    <string name="depth_title">2.5D-слои</string>
+    <string name="depth_generate">Создать 2.5D-слои (ML Kit)</string>
+    <string name="depth_regenerate">Обновить 2.5D-слои (ML Kit)</string>
+    <string name="depth_enable">Включить 2.5D-глубину</string>
+    <string name="depth_parallax">3D-параллакс</string>
+    <string name="clock_enable">Стеклянные часы (В разработке, крайне не рекомендуется использовать)</string>
+    <string name="clock_font_rounded">Скругленный</string>
+    <string name="clock_font_serif">Обычный</string>
+    <string name="clock_font_condensed">Сжатый</string>
+    <string name="clock_font_mono">Моноширный</string>
+    <string name="clock_mode_glass">Стекло</string>
+    <string name="clock_mode_outline">Контур</string>
+    <string name="clock_pos_y">Позиция по вертикали</string>
+    <string name="clock_scale">Размер часов</string>
+
+    <!-- Вкладка Эффекты -->
+    <string name="param_touch_radius">Область захвата (Touch Radius)</string>
+    <string name="effect_tap_ripple">Бульк при тапе (Tap Ripple)</string>
+    <string name="ripple_jelly_wave">Волна-желе</string>
+    <string name="ripple_puddle">Лужа</string>
+    <string name="param_ripple_radius">Радиус булька</string>
+    <string name="param_ripple_strength">Сила дисторшена булька</string>
+    <string name="param_ripple_duration">Длительность булька</string>
+    <string name="effect_chromatic">Хроматическая аберрация</string>
+    <string name="param_chromatic_strength">Сила аберрации (RGB-сдвиг)</string>
+    <string name="param_gloss">Глянцевый блик (Specular)</string>
+
+    <!-- Экран Галереи -->
+    <string name="gallery_title">Галерея пресетов</string>
+    <string name="gallery_subtitle">Сохранение и обмен .wiggle сценами</string>
+    <string name="gallery_save_current">Сохранить сцену</string>
+    <string name="gallery_import_wiggle">Импорт .wiggle</string>
+    <string name="gallery_empty">Пока нет сохранённых пресетов. Настройте обои в Редакторе и сохраните их сюда, или импортируйте файл .wiggle.</string>
+    <string name="gallery_load">Открыть</string>
+    <string name="gallery_export">Экспорт</string>
+    <string name="gallery_delete">Удалить</string>
+    <string name="gallery_zones_count">Зон: %1$d</string>
+    <string name="gallery_badge_25d">2.5D</string>
+    <string name="gallery_preset_saved">Сцена сохранена в Галерею!</string>
+    <string name="gallery_preset_loaded">Пресет загружен!</string>
+    <string name="gallery_export_ok">Архив .wiggle экспортирован!</string>
+    <string name="gallery_import_ok">Архив .wiggle импортирован!</string>
+    <string name="gallery_import_err">Не удалось открыть файл .wiggle</string>
+
+    <!-- Экран Настроек -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_subtitle">Основные</string>
+    <string name="settings_language">Язык приложения</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+
+    <string name="settings_fps_limit">Лимит FPS</string>
+    <string name="settings_triggers">Триггеры и тактильность</string>
+    <string name="trigger_haptics">Тактильный отклик (Haptics)</string>
+    <string name="trigger_unlock">Подскок при разблокировке</string>
+    <string name="trigger_charger">Волна при подключении зарядки</string>
+
+    <string name="toast_image_error">Не удалось открыть изображение</string>
+</resources>

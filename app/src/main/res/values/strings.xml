@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OriginWallpaper</string>
+
+    <!-- Bottom Action Bar Tabs -->
+    <string name="tab_gallery">Gallery</string>
+    <string name="tab_editor">Editor</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Editor HUD & Actions -->
+    <string name="status_sleeping">- -</string>
+    <string name="btn_photo">Photo</string>
+    <string name="btn_heatmap">Map</string>
+    <string name="btn_grid">Grid</string>
+    <string name="btn_hide_ui">Hide</string>
+    <string name="btn_show_ui">UI</string>
+    <string name="btn_reset_view">1:1</string>
+    <string name="btn_apply_wallpaper">Set Wallpaper</string>
+    <string name="btn_shake">Shake</string>
+    <string name="btn_params">Params</string>
+    <string name="btn_close">Cancel</string>
+
+    <!-- Empty State -->
+    <string name="empty_title">Choose Wallpaper Image</string>
+    <string name="empty_subtitle">Load any static photo from gallery and start editing.</string>
+    <string name="empty_pick_btn">Pick...</string>
+
+    <!-- Editor Tools -->
+    <string name="tool_live_test">Live Test</string>
+    <string name="tool_lasso">Lasso</string>
+    <string name="tool_brush">Brush</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_ml_tap">ML Kit</string>
+    <string name="tool_pivot">Pivot</string>
+
+    <!-- Editor Sheet Tabs -->
+    <string name="sheet_tab_zones">Zones</string>
+    <string name="sheet_tab_depth">2.5D &amp; Clock</string>
+    <string name="sheet_tab_effects">Effects</string>
+
+    <!-- Zones Sheet -->
+    <string name="zones_title">Zones (%1$d)</string>
+    <string name="zones_add">Add Zone</string>
+    <string name="zones_default_name">Zone %1$d</string>
+    <string name="zones_empty_hint">Tap «+», then pick a tool and mark an area on the artwork.</string>
+    <string name="zones_action_fill">Fill all</string>
+    <string name="zones_action_clear">Clear mask</string>
+    <string name="zones_action_up">Move up</string>
+    <string name="zones_action_down">Move down</string>
+    <string name="zones_action_delete">Delete</string>
+
+    <string name="behavior_jelly">Jelly</string>
+    <string name="behavior_pendulum">Pendulum</string>
+    <string name="behavior_pin">Pin</string>
+    <string name="behavior_water">Water</string>
+
+    <string name="preset_rubber">Rubber</string>
+    <string name="preset_soft_jelly">Soft Jelly</string>
+    <string name="preset_slime">Slime</string>
+    <string name="preset_hair">Hair</string>
+    <string name="preset_water">Water</string>
+
+    <string name="weight_paint_section">Weight Paint</string>
+    <string name="param_edge_feather">Edge Feather</string>
+    <string name="param_bezier_p1">Bezier P1</string>
+    <string name="param_bezier_p2">Bezier P2</string>
+    <string name="pin_lock_hint">Freezes this region (weight = 0) over all other overlapping zones.</string>
+
+    <string name="zone_physics_section">Zone Physics</string>
+    <string name="param_mass">Mass / Inertia</string>
+    <string name="param_stiffness">Stiffness</string>
+    <string name="param_damping">Damping</string>
+    <string name="param_strength">Wiggle Strength</string>
+    <string name="param_touch_sens">Touch Sensitivity</string>
+    <string name="param_response_curve">Response Curve</string>
+    <string name="param_squash">Squash &amp; Stretch</string>
+    <string name="param_max_disp">Max Displacement</string>
+    <string name="param_gyro">Gyro / Shake</string>
+    <string name="param_axis_lock">Axis Lock</string>
+    <string name="axis_free">Free</string>
+    <string name="axis_horizontal">Horizontal</string>
+    <string name="axis_vertical">Vertical</string>
+    <string name="axis_radial">Radial</string>
+
+    <string name="secondary_motion_section">Parent-Child (Secondary Motion)</string>
+    <string name="parent_none">None</string>
+    <string name="param_coupling">Coupling</string>
+    <string name="param_delay">Delay</string>
+    <string name="unit_ms">%1$d ms</string>
+
+    <!-- 2.5D & Clock Tab -->
+    <string name="depth_title">2.5D Layers</string>
+    <string name="depth_generate">Create 2.5D Layers (ML Kit)</string>
+    <string name="depth_regenerate">Rebuild 2.5D Layers (ML Kit)</string>
+    <string name="depth_enable">Enable 2.5D Depth</string>
+    <string name="depth_parallax">3D Parallax</string>
+    <string name="clock_enable">Glass Clock (WIP, not recommended to use!)</string>
+    <string name="clock_font_rounded">Rounded</string>
+    <string name="clock_font_serif">Serif</string>
+    <string name="clock_font_condensed">Condensed</string>
+    <string name="clock_font_mono">Mono</string>
+    <string name="clock_mode_glass">Glass</string>
+    <string name="clock_mode_outline">Outline</string>
+    <string name="clock_pos_y">Vertical Position</string>
+    <string name="clock_scale">Clock Scale</string>
+
+    <!-- Effects Tab -->
+    <string name="param_touch_radius">Touch Radius</string>
+    <string name="effect_tap_ripple">Tap Ripple</string>
+    <string name="ripple_jelly_wave">Jelly Wave</string>
+    <string name="ripple_puddle">Puddle</string>
+    <string name="param_ripple_radius">Ripple Radius</string>
+    <string name="param_ripple_strength">Ripple Distortion</string>
+    <string name="param_ripple_duration">Ripple Duration</string>
+    <string name="effect_chromatic">Chromatic Aberration</string>
+    <string name="param_chromatic_strength">Effect Strength</string>
+    <string name="param_gloss">Specular Strength</string>
+
+    <!-- Gallery Screen -->
+    <string name="gallery_title">Preset Gallery</string>
+    <string name="gallery_subtitle">Save, apply, and share .wiggle scenes</string>
+    <string name="gallery_save_current">Save Current Scene</string>
+    <string name="gallery_import_wiggle">Import .wiggle</string>
+    <string name="gallery_empty">No saved presets yet. Customize your wallpaper in the Editor and save it here or import a .wiggle archive.</string>
+    <string name="gallery_load">Load</string>
+    <string name="gallery_export">Export</string>
+    <string name="gallery_delete">Delete</string>
+    <string name="gallery_zones_count">%1$d zones</string>
+    <string name="gallery_badge_25d">2.5D</string>
+    <string name="gallery_preset_saved">Saved to Gallery!</string>
+    <string name="gallery_preset_loaded">Preset loaded!</string>
+    <string name="gallery_export_ok">Exported .wiggle archive!</string>
+    <string name="gallery_import_ok">Imported .wiggle archive!</string>
+    <string name="gallery_import_err">Failed to import .wiggle file</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Language, frame rate &amp; triggers</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+
+    <string name="settings_fps_limit">FPS Limit</string>
+    <string name="settings_triggers">Triggers &amp; Haptics</string>
+    <string name="trigger_haptics">Tactile Feedback (Haptics)</string>
+    <string name="trigger_unlock">Bounce on Unlock</string>
+    <string name="trigger_charger">Impulse on Charger plugged in</string>
+
+    <string name="toast_image_error">Failed to open image</string>
+</resources>
